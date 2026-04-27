@@ -47,3 +47,4 @@ if ($path === '/bookings' && !in_array($method, ['POST', 'OPTIONS'], true)) {
 }
 
 Response::json(404, ['error' => 'Not Found']);
+ 
